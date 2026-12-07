@@ -1,0 +1,509 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rajmandir Ice Cream | Premium Ice Cream Boutique</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                <span>🍨</span> Rajmandir Ice Cream
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Open menu">☰</button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#menu">Our Menu</a></li>
+                <li><a href="#custom">Create Bowl</a></li>
+                <li><a href="#reviews">Reviews</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#cart" class="cart-link">🛒 Cart <span id="cart-count">0</span></a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="eyebrow">WELCOME TO RAJMANDIR ICE CREAM</span>
+
+            <h1>
+                A Little Scoop<br>
+                Of <span>Happiness.</span>
+            </h1>
+
+            <p>
+                Experience the joy of creamy, handcrafted ice cream.
+                Beautiful flavours, fresh ingredients and happiness
+                served in every bowl.
+            </p>
+
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-primary">Explore Our Menu →</a>
+                <a href="#about" class="btn btn-outline">Our Story</a>
+            </div>
+
+            <div class="hero-note">
+                <span>★★★★★</span>
+                <p>Made with love. Enjoyed with happiness.</p>
+            </div>
+
+        </div>
+
+        <div class="hero-photo">
+
+            <img
+                src="image5.avif"
+                alt="Ice cream dessert">
+
+            <div class="photo-label">
+                <strong>Fresh & Creamy</strong>
+                <span>Every single scoop</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+
+    <section class="features">
+
+        <div class="feature">
+            <span>🍓</span>
+            <div>
+                <h3>Fresh Flavours</h3>
+                <p>Delicious flavour choices</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <span>❤️</span>
+            <div>
+                <h3>Made With Love</h3>
+                <p>Every scoop is special</p>
+            </div>
+        </div>
+
+        <div class="feature">
+            <span>✨</span>
+            <div>
+                <h3>Premium Quality</h3>
+                <p>A delightful experience</p>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+
+    <section class="section" id="categories">
+
+        <div class="section-heading">
+            <span class="eyebrow">EXPLORE OUR COLLECTION</span>
+            <h2>Something For Every Craving</h2>
+            <p>Choose your favourite dessert collection.</p>
+        </div>
+
+        <div class="category-grid">
+
+            <button class="category-card" onclick="filterCategory('Scoops')">
+                <img
+                    src="image1.jpg"
+                    alt="Ice cream scoops">
+                <span>01</span>
+                <h3>Ice Cream scoops</h3>
+            </button>
+
+            <button class="category-card" onclick="filterCategory('Scoops')">
+                <img
+                    src="image2.webp"
+                    alt="Ice cream scoops">
+                <span>01</span>
+                <h3>Delights</h3>
+            </button>
+
+            <button class="category-card" onclick="filterCategory('Milkshakes')">
+                <img
+                    src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=600&q=85"
+                    alt="Creamy milkshake">
+                <span>03</span>
+                <h3>Milkshakes</h3>
+            </button>
+
+            <button class="category-card" onclick="filterCategory('Scoops')">
+                <img
+                    src="falooda-recipe-featured.webp"
+                    alt="Ice cream scoops">
+                <span>01</span>
+                <h3>Falooda</h3>
+            </button>
+
+            
+
+        </div>
+
+    </section>
+
+
+    <!-- OFFER BANNER -->
+
+    <section class="offer">
+
+        <div class="offer-content">
+
+            <span class="eyebrow">A SWEET LITTLE SURPRISE</span>
+
+            <h2>More Scoops.<br>More Happiness.</h2>
+
+            <p>
+                Enjoy a special 20% discount on your order.
+                Treat yourself to something delicious!
+            </p>
+
+            <div class="coupon-code">
+                USE CODE: <strong>SWEET20</strong>
+            </div>
+
+            <a href="#menu" class="btn btn-primary">Shop Now →</a>
+
+        </div>
+
+        <div class="offer-photo">
+
+            <img
+                src="image4.jpg"
+                alt="Colourful ice cream dessert">
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCT MENU -->
+
+    <section class="section menu-section" id="menu">
+
+        <div class="section-heading">
+            <span class="eyebrow">MADE TO MAKE YOU SMILE</span>
+            <h2>Our Signature Menu</h2>
+            <p>Discover your next favourite flavour.</p>
+        </div>
+
+        <div class="search-area">
+
+            <input
+                type="text"
+                id="search-input"
+                placeholder="Search your favourite flavour...">
+
+            <button id="search-btn">Search</button>
+
+        </div>
+
+        <div class="filter-buttons">
+
+            <button class="filter-btn active" onclick="filterCategory('All')">All</button>
+            <button class="filter-btn" onclick="filterCategory('Scoops')">Ice cream Scoops</button>
+            <button class="filter-btn" onclick="filterCategory('Delights')">Delights</button>
+           <button class="filter-btn" onclick="filterCategory('Milkshakes')">Milkshakes</button>
+           <button class="filter-btn" onclick="filterCategory('Falooda')">Falooda</button>
+        </div>
+
+        <div class="product-grid" id="product-container"></div>
+
+    </section>
+
+
+    <!-- BUILD YOUR OWN BOWL -->
+
+    <section class="custom-section" id="custom">
+
+        <div class="custom-photo">
+
+            <img
+                src="visually-rich-close-up-rustic-speckled-bowl-filled-multiple-scoops-delicious-ice-cream-vanilla-strawberry-414546046.webp"
+                alt="Ice cream dessert bowl">
+
+        </div>
+
+        <div class="custom-content">
+
+            <span class="eyebrow">YOUR DESSERT, YOUR WAY</span>
+
+            <h2>Create Your<br>Dream Ice Cream Bowl</h2>
+
+            <p>
+                Choose your favourite flavours, select the number
+                of scoops and add delicious toppings.
+            </p>
+
+            <label for="bowl-flavour">Choose Your Flavour</label>
+
+            <select id="bowl-flavour">
+                <option value="Vanilla">Vanilla</option>
+                <option value="Strawberry">Strawberry</option>
+                <option value="Black Current">Black Current</option>
+                <option value="Butter Scotch">Butter Scotch</option>
+                <option value="Red Peru">Red Peru</option>
+                <option value="Dark Chocolate">Dark Chocolate</option>
+                <option value="Browne Chocolate">Browne Chocolate</option>
+                <option value="Afghan Mewa">Afghan Mewa</option>
+            </select>
+
+            <label for="bowl-quantity">Number of Scoops</label>
+
+            <select id="bowl-quantity">
+                <option value="1">1 Scoop</option>
+                <option value="2">2 Scoops</option>
+                <option value="3">3 Scoops</option>
+            </select>
+
+            <label for="bowl-topping">Choose Topping</label>
+
+            <select id="bowl-topping">
+                <option value="No topping">No Topping</option>
+                <option value="Chocolate Chips">Chocolate Chips (+₹15)</option>
+                <option value="Almonds">Almonds (+₹20)</option>
+                <option value="Oreo Crumbs">Oreo Crumbs (+₹20)</option>
+            </select>
+
+            <div class="custom-price">
+                Your Bowl: ₹<span id="bowl-price">60</span>
+            </div>
+
+            <button class="btn btn-primary" id="add-bowl">
+                Add Custom Bowl to Cart
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+
+    <section class="section about-section" id="about">
+
+        <div class="about-photo">
+
+            <img
+                src="image11.jfif"
+                alt="Delicious ice cream dessert">
+
+        </div>
+
+        <div class="about-content">
+
+            <span class="eyebrow">OUR LITTLE STORY</span>
+
+            <h2>We Believe Happiness Comes In Scoops.</h2>
+
+            <p>
+                Sweet Scoops is a place for everyone who loves
+                delicious desserts. Our menu brings together
+                delightful flavours, creamy textures and sweet
+                memories.
+            </p>
+
+            <p>
+                From our famous Peru(Guava) Ice Cream to classic vanilla to rich chocolate, we offer a variety of delicious flavours. Our special Peru Ice Cream is a must-try for every dessert lover!
+            </p>
+            <p>
+                There's a special scoop waiting just for you.
+            </p>    
+
+            <a href="#menu" class="btn btn-primary">Discover Our Menu</a>
+
+        </div>
+
+    </section>
+
+
+    <!-- SHOPPING CART -->
+
+    <section class="section cart-section" id="cart">
+
+        <div class="section-heading">
+            <span class="eyebrow">YOUR SWEET SELECTION</span>
+            <h2>Your Shopping Cart</h2>
+            <p>Review your order before placing it.</p>
+        </div>
+
+        <div class="cart-layout">
+
+            <div class="cart-items" id="cart-items">
+                <p class="empty-cart">Your cart is empty. Add your favourite scoops!</p>
+            </div>
+
+            <div class="cart-summary">
+
+                <h3>Order Summary</h3>
+
+                <div class="summary-line">
+                    <span>Subtotal</span>
+                    <strong>₹<span id="subtotal">0</span></strong>
+                </div>
+
+                <div class="summary-line">
+                    <span>Discount</span>
+                    <strong>₹<span id="discount">0</span></strong>
+                </div>
+
+                <div class="coupon-area">
+                    <input type="text" id="coupon-input" placeholder="Coupon code">
+                    <button id="apply-coupon">Apply</button>
+                </div>
+
+                <p id="coupon-message"></p>
+
+                <div class="total-line">
+                    <span>Total</span>
+                    <strong>₹<span id="total-price">0</span></strong>
+                </div>
+
+                <button class="checkout-btn" id="checkout-btn">
+                    Place Demo Order →
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CUSTOMER REVIEWS -->
+
+    <section class="section reviews-section" id="reviews">
+
+        <div class="section-heading">
+            <span class="eyebrow">SWEET WORDS</span>
+            <h2>Our Customers Love Us</h2>
+            <p>Some lovely feedback from our customers.</p>
+        </div>
+
+        <div class="review-grid">
+
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"The chocolate scoop is so creamy and delicious. I love the presentation!"</p>
+                <h3>Priya Sharma</h3>
+                <span>Happy Customer</span>
+            </article>
+
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"Beautiful dessert bowls and amazing flavours. Definitely visiting again!"</p>
+                <h3>Rahul Patil</h3>
+                <span>Happy Customer</span>
+            </article>
+
+            <article class="review-card">
+                <div class="stars">★★★★★</div>
+                <p>"The mango ice cream is my favourite. A lovely place for dessert lovers."</p>
+                <h3>Neha Desai</h3>
+                <span>Happy Customer</span>
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="section contact-section" id="contact">
+
+        <div class="section-heading">
+            <span class="eyebrow">SAY HELLO</span>
+            <h2>Let's Make Something Sweet!</h2>
+            <p>Have a question? Send us a message.</p>
+        </div>
+
+        <div class="contact-layout">
+
+            <div class="contact-info">
+                <h3>Visit Rajmandir Ice Cream</h3>
+                <p>📍 D. Y. Patil hospital kadamwadi road, Shravan pride Kolhapur, Maharashtra, India</p>
+                <p>📞 +91 9834730797</p>
+                <p>✉️ rajmandir1305@gmail.com</p>
+                <p>🕒 Every Day: 10 AM – 12 PM</p>
+            </div>
+
+            <form id="contact-form">
+
+                <input type="text" id="customer-name"
+                       placeholder="Your Name" required>
+
+                <input type="email" id="customer-email"
+                       placeholder="Your Email" required>
+
+                <textarea id="customer-message"
+                          placeholder="Your Message" required></textarea>
+
+                <button type="submit" class="btn btn-primary">
+                    Send Message →
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <h2>🍨 RAJMANDIR ICE CREAM<h2>
+
+        <p>A little scoop of happiness in every bowl.</p>
+
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 Rajmandir Ice Cream. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
